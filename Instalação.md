@@ -3,6 +3,7 @@
 
 ## Instalar IDE
 [Visual Studio Code](https://code.visualstudio.com/)
+
 [PyCharm](https://www.jetbrains.com/pt-br/pycharm/download/)
 
 ## Ativar o ambiente virtual
