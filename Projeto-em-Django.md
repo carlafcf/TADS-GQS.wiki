@@ -13,4 +13,4 @@
 
 ## Teste
 
-`python manage.py tests nome_da_aplicacao.tests`
+`python manage.py test nome_da_aplicacao.tests`
